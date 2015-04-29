@@ -14,16 +14,16 @@ Endpoints:
 	} 
 	
 	Create Task 
-	Post “/“, req.body
+	Post “api/tasks/“, req.body
 	
 	Require Field: 
 	-taskUserId, name
 	
 	Get All Tasks 
-	“/:userid”
+	“/api/tasks/:userid”
 
 	Get one Task 
-	“/:userid/:taskid” 
+	“/api/tasks/:userid/:taskid” 
 	
 	Blocked Sites 
 	{ 
@@ -34,8 +34,8 @@ Endpoints:
 	}
 	
 	Get All Blocked Sites
-	/:userid
+	/api/blocked-sites/:userid
 
 
 	/Get one Blocked Site 
-	“/:userid/:blockedSiteId” 
+	“api/blocked-sites/:userid/:blockedSiteId” 
