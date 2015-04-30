@@ -16,12 +16,10 @@ session storage.
 
 ```js
 {
-    name: String,
+    title: String,
     taskUserId: String,
     timeDuration: Number,
-    created: String,
-    updatedTimeStamp: Number,
-    Complete: Boolean
+    completed: Boolean
 } 
 ```
     
