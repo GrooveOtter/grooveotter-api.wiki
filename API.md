@@ -1,41 +1,58 @@
-GrooveOtter Documentation
+`uid` means the current user id. This will be removed when we setup proper
+authenticated sessions.
 
-Limitation: 
-Currently, the API has some limitations particularly in relation to authentication. While we’d like to have a completely restful app, we’re starting with a focus on endpoints and we’ll be moving into authentication and session storage. 
+`rid` means the resource id for the given endpoint.
 
-Endpoints: 
-	Tasks: 
-	{   name: String,
-  taskUserId: String,
-  timeDuration: Number,
-  created: String,
-  updatedTimeStamp: Number,
-  Complete: Boolean
-	} 
-	
-	Create Task 
-	Post “api/tasks/“, req.body
-	
-	Require Field: 
-	-taskUserId, name
-	
-	Get All Tasks 
-	“/api/tasks/:userid”
+# Limitations
 
-	Get one Task 
-	“/api/tasks/:userid/:taskid” 
-	
-	Blocked Sites 
-	{ 
-		site: String, 
-		info: String, 
-		blockedSiteId: String, 
-		active: Boolean
-	}
-	
-	Get All Blocked Sites
-	/api/blocked-sites/:userid
+Currently, the API has some limitations particularly in relation to
+authentication. While we’d like to have a completely restful app, we’re
+starting with a focus on endpoints and we’ll be moving into authentication and
+session storage. 
 
+# Endpoints
 
-	/Get one Blocked Site 
-	“api/blocked-sites/:userid/:blockedSiteId” 
+### Tasks
+
+```js
+{
+    name: String,
+    taskUserId: String,
+    timeDuration: Number,
+    created: String,
+    updatedTimeStamp: Number,
+    Complete: Boolean
+} 
+```
+    
+
+#### `POST /api/tasks/{uid}`
+
+Creates a task for the user with the `taskUserId` and `name` fields.
+
+#### `GET /api/tasks/{uid}`
+
+Lists all tasks for the user.
+
+#### `GET /api/tasks/{uid}/{rid}`
+
+Retrieves the task with the given id.
+
+# Blocked Sites 
+
+```js
+{ 
+    site: String, 
+    info: String, 
+    blockedSiteId: String, 
+    active: Boolean
+}
+```
+
+#### `GET /api/blocked-sites/{uid}`
+
+Lists all blocked sites for the user.
+
+#### `GET /api/blocked-sties/{uid}/{rid}`
+
+Retrieves the task with the given id.
