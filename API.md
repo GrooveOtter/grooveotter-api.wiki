@@ -24,7 +24,7 @@ session storage.
 ```
     
 
-#### `POST /api/tasks/{uid}`
+#### `POST /api/tasks/`
 
 Creates a task for the user with the `taskUserId` and `name` fields.
 
