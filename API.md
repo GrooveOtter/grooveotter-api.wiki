@@ -24,15 +24,15 @@ session storage.
 ```
     
 
-#### `POST /api/tasks/`
+#### `POST /api/users/{uid}/tasks/`
 
-Creates a task for the user with the `taskUserId` and `name` fields.
+Creates a task for the user with the `userId` and `title` fields.
 
-#### `GET /api/tasks/{uid}`
+#### `GET /api/users/{uid}/tasks/{uid}`
 
 Lists all tasks for the user.
 
-#### `GET /api/tasks/{uid}/{rid}`
+#### `GET /api/users/{uid}/tasks/{rid}
 
 Retrieves the task with the given id.
 
@@ -45,12 +45,3 @@ Retrieves the task with the given id.
     blockedSiteId: String, 
     active: Boolean
 }
-```
-
-#### `GET /api/blocked-sites/{uid}`
-
-Lists all blocked sites for the user.
-
-#### `GET /api/blocked-sties/{uid}/{rid}`
-
-Retrieves the task with the given id.
